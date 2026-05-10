@@ -1,3 +1,5 @@
+<img width="1508" height="848" alt="image" src="https://github.com/user-attachments/assets/685c9c84-cefe-48a4-bdba-04f3baf88e72" />
+
 # How-to-Measure-Students-Cybersecurity-Skills
 
 ![Image description](https://dev-to-uploads.s3.amazonaws.com/uploads/articles/tdi712i5fmaue510yqfx.png)
